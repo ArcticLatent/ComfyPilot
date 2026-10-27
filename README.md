@@ -7,11 +7,13 @@
 
 <p align="center">
   <b>Install, run and keep ComfyUI up to date, the easy way.</b><br />
-  A native desktop app for Linux and Windows.
+  A native desktop app for Linux and Windows.<br />
+  <a href="https://comfypilot.arcticlatent.ai">comfypilot.arcticlatent.ai</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ArcticLatent/ComfyPilot/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ArcticLatent/ComfyPilot?style=for-the-badge&color=BD93F9&label=Download" /></a>
+  <a href="https://comfypilot.arcticlatent.ai"><img alt="Website" src="https://img.shields.io/badge/Website-comfypilot.arcticlatent.ai-1e1f24?style=for-the-badge" /></a>
   <img alt="Linux and Windows" src="https://img.shields.io/badge/Linux%20%C2%B7%20Windows-1e1f24?style=for-the-badge" />
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/ArcticLatent/ComfyPilot?style=for-the-badge&color=1e1f24" /></a>
 </p>
@@ -112,8 +114,8 @@ needs.
 
 ## Download
 
-Get the file for your system from the
-[latest release](https://github.com/ArcticLatent/ComfyPilot/releases/latest).
+Get the file for your system from [comfypilot.arcticlatent.ai](https://comfypilot.arcticlatent.ai/#download)
+or the [latest release](https://github.com/ArcticLatent/ComfyPilot/releases/latest).
 
 | System | File | Install |
 | --- | --- | --- |
